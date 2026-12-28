@@ -1,0 +1,82 @@
+[
+  {
+    "pair": "25.1->26.0",
+    "changed": 365,
+    "space": 1,
+    "space_pct": 0.3,
+    "onechar": 93,
+    "onechar_pct": 25.5,
+    "other": 271,
+    "other_pct": 74.2
+  },
+  {
+    "pair": "26.0->26.1",
+    "changed": 192,
+    "space": 0,
+    "space_pct": 0.0,
+    "onechar": 34,
+    "onechar_pct": 17.7,
+    "other": 158,
+    "other_pct": 82.3
+  },
+  {
+    "pair": "26.1->27.0",
+    "changed": 301,
+    "space": 0,
+    "space_pct": 0.0,
+    "onechar": 139,
+    "onechar_pct": 46.2,
+    "other": 162,
+    "other_pct": 53.8
+  },
+  {
+    "pair": "27.0->27.1",
+    "changed": 338,
+    "space": 0,
+    "space_pct": 0.0,
+    "onechar": 146,
+    "onechar_pct": 43.2,
+    "other": 192,
+    "other_pct": 56.8
+  },
+  {
+    "pair": "27.1->28.0",
+    "changed": 9351,
+    "space": 7831,
+    "space_pct": 83.7,
+    "onechar": 554,
+    "onechar_pct": 5.9,
+    "other": 966,
+    "other_pct": 10.3
+  },
+  {
+    "pair": "28.0->28.1",
+    "changed": 457,
+    "space": 8,
+    "space_pct": 1.8,
+    "onechar": 212,
+    "onechar_pct": 46.4,
+    "other": 237,
+    "other_pct": 51.9
+  },
+  {
+    "pair": "28.1->29.0",
+    "changed": 266,
+    "space": 0,
+    "space_pct": 0.0,
+    "onechar": 85,
+    "onechar_pct": 32.0,
+    "other": 181,
+    "other_pct": 68.0
+  },
+  {
+    "pair": "29.0->29.1",
+    "changed": 86,
+    "space": 10,
+    "space_pct": 11.6,
+    "onechar": 17,
+    "onechar_pct": 19.8,
+    "other": 59,
+    "other_pct": 68.6
+  }
+]

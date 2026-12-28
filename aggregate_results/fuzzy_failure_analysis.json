@@ -1,0 +1,8 @@
+{
+ "residual_lost": 1440,
+ "wrong": 372,
+ "wrong_scored_higher": 290,
+ "tie": 82,
+ "negation_wrong": 7,
+ "mean_gap": 20.38
+}

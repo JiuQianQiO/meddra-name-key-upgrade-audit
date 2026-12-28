@@ -1,0 +1,42 @@
+{
+  "pair": "27.1->28.0",
+  "query_set": 79661,
+  "identity_exact": {
+    "unique_original": 52393,
+    "unique_other": 41,
+    "amb_keep_original": 17916,
+    "amb_without_original": 32,
+    "lost_unchanged": 2,
+    "lost_changed": 9277
+  },
+  "identity_after_space_deletion": {
+    "unique_original": 58917,
+    "unique_other": 49,
+    "amb_keep_original": 19223,
+    "amb_without_original": 32,
+    "lost_unchanged": 2,
+    "lost_changed": 1438
+  },
+  "rates": {
+    "unique_pct": 65.8214,
+    "identity_correct_pct": 65.77,
+    "unique_other_pct": 0.0515,
+    "unique_pct_after": 74.0212,
+    "identity_correct_pct_after": 73.9597
+  },
+  "table4_anchors": {
+    "official_llt_rows": 6744,
+    "armA_flagged": 6743,
+    "direct_not_in_old_current": 1,
+    "armB_flagged": 9253,
+    "table3_covered_271_280": 9249,
+    "armC_flagged": 27169,
+    "armC_potential_review_units": 17075,
+    "B_intersect_ambiguous": 32,
+    "ambiguous_groups_28_0": 7854,
+    "manual_single_items": 9221,
+    "manual_groups": 7854,
+    "gain_C_over_B": 17916,
+    "note": "armA/armB/armC alert counts and review-unit composition follow aggregate_results/three_arm_comparison.json; direct_not_in_old_current, B∩amb, and ambiguous_groups are recomputed here"
+  }
+}

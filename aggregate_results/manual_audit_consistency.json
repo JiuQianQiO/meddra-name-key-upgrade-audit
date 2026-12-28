@@ -1,0 +1,19 @@
+{
+  "source": "seed 20261205 resampled audit",
+  "drift_200": {
+    "n": 200,
+    "observed_agreement": "199/200",
+    "observed_agreement_pct": 99.5,
+    "cohen_kappa": 0.9812,
+    "clopper_pearson_ci_pct": [97.25, 99.99],
+    "gwets_ac1": 0.9812
+  },
+  "collision_100": {
+    "n": 100,
+    "observed_agreement": "98/100",
+    "observed_agreement_pct": 98.0,
+    "cohen_kappa": 0.0,
+    "clopper_pearson_ci_pct": [92.96, 99.76],
+    "gwets_ac1": 0.9796
+  }
+}

@@ -1,0 +1,304 @@
+{
+ "definition": {
+  "concept_domain": "concept_status 为空（现用概念）",
+  "name_domain": "synonyms 字段全部取值（含首选名），按 | 分隔",
+  "normalization": "无（原始字符串精确比较）",
+  "group_rule": "同一字符串对应 >=2 个现用概念",
+  "source": "Thesaurus_<ver>.FLAT.zip / Thesaurus.txt（tab 分隔 9 列，第 3 列为 synonyms）"
+ },
+ "per_version": [
+  {
+   "version": "22.09d",
+   "total_concepts": 175929,
+   "active_concepts": 167460,
+   "groups": 19396,
+   "concepts_in_groups": 31846,
+   "pct": 19.0171,
+   "max_group_codes": 129
+  },
+  {
+   "version": "23.03d",
+   "total_concepts": 184178,
+   "active_concepts": 175675,
+   "groups": 20068,
+   "concepts_in_groups": 32934,
+   "pct": 18.7471,
+   "max_group_codes": 129
+  },
+  {
+   "version": "23.09d",
+   "total_concepts": 187148,
+   "active_concepts": 178591,
+   "groups": 20559,
+   "concepts_in_groups": 33631,
+   "pct": 18.8313,
+   "max_group_codes": 129
+  },
+  {
+   "version": "24.03d",
+   "total_concepts": 190347,
+   "active_concepts": 181747,
+   "groups": 21210,
+   "concepts_in_groups": 34562,
+   "pct": 19.0165,
+   "max_group_codes": 131
+  },
+  {
+   "version": "24.09e",
+   "total_concepts": 195921,
+   "active_concepts": 187262,
+   "groups": 21808,
+   "concepts_in_groups": 35742,
+   "pct": 19.0866,
+   "max_group_codes": 132
+  },
+  {
+   "version": "25.03e",
+   "total_concepts": 199939,
+   "active_concepts": 191154,
+   "groups": 22325,
+   "concepts_in_groups": 36600,
+   "pct": 19.1469,
+   "max_group_codes": 132
+  },
+  {
+   "version": "25.09e",
+   "total_concepts": 206935,
+   "active_concepts": 198064,
+   "groups": 23076,
+   "concepts_in_groups": 37838,
+   "pct": 19.1039,
+   "max_group_codes": 133
+  },
+  {
+   "version": "26.03e",
+   "total_concepts": 211072,
+   "active_concepts": 202143,
+   "groups": 23678,
+   "concepts_in_groups": 38706,
+   "pct": 19.1478,
+   "max_group_codes": 136
+  },
+  {
+   "version": "26.09d",
+   "total_concepts": 213524,
+   "active_concepts": 204523,
+   "groups": 23946,
+   "concepts_in_groups": 39128,
+   "pct": 19.1313,
+   "max_group_codes": 139
+  }
+ ],
+ "detail_26.09d": {
+  "active_concepts": 204523,
+  "groups": 23946,
+  "concepts_in_groups": 39128,
+  "pct": 19.1313,
+  "by_semantic_type_top10": [
+   [
+    "Gene or Genome",
+    7055
+   ],
+   [
+    "Amino Acid, Peptide, or Protein",
+    2939
+   ],
+   [
+    "Amino Acid, Peptide, or Protein|Enzyme",
+    1938
+   ],
+   [
+    "Finding",
+    1541
+   ],
+   [
+    "Laboratory Procedure",
+    1361
+   ],
+   [
+    "Intellectual Product",
+    1051
+   ],
+   [
+    "Neoplastic Process",
+    962
+   ],
+   [
+    "Disease or Syndrome",
+    649
+   ],
+   [
+    "Geographic Area",
+    594
+   ],
+   [
+    "Amino Acid, Peptide, or Protein|Receptor",
+    512
+   ]
+  ],
+  "by_subset_top10": [
+   [
+    "(跨子集)",
+    22739
+   ],
+   [
+    "US Counties Terminology",
+    424
+   ],
+   [
+    "Cellosaurus Disease Terminology",
+    347
+   ],
+   [
+    "FDA Established Names and Unique Ingredient Identifier Codes Terminology",
+    113
+   ],
+   [
+    "CDRH Medical Device Component Terminology",
+    27
+   ],
+   [
+    "ACC/AHA Pediatric and Congenital Cardiology EHR Terminology",
+    23
+   ],
+   [
+    "Operational Ontology for Radiation Oncology Prostate Cancer Terminology",
+    23
+   ],
+   [
+    "Pediatric Oncology Biomarkers/Targets Associated with Other Relevant Evidence",
+    21
+   ],
+   [
+    "CareLex eTMF Terminology",
+    12
+   ],
+   [
+    "FACIT-Dyspnea 10 Item Short Form",
+    10
+   ]
+  ],
+  "group_size_distribution": {
+   "2": 19370,
+   "3": 2983,
+   "4": 801,
+   "5": 296,
+   "6": 163,
+   "7": 80,
+   "8": 58,
+   "9": 34,
+   "10": 25,
+   "11": 29
+  },
+  "largest_groups": [
+   {
+    "synonym": "EC 2.7.11.1",
+    "n_codes": 139,
+    "example_codes": [
+     "C101457",
+     "C101460",
+     "C101561"
+    ]
+   },
+   {
+    "synonym": "Unknown",
+    "n_codes": 129,
+    "example_codes": [
+     "C129320",
+     "C150001",
+     "C150002"
+    ]
+   },
+   {
+    "synonym": "No",
+    "n_codes": 119,
+    "example_codes": [
+     "C136567",
+     "C148092",
+     "C153561"
+    ]
+   },
+   {
+    "synonym": "Yes",
+    "n_codes": 111,
+    "example_codes": [
+     "C118396",
+     "C121369",
+     "C129264"
+    ]
+   },
+   {
+    "synonym": "2",
+    "n_codes": 97,
+    "example_codes": [
+     "C105725",
+     "C120074",
+     "C137993"
+    ]
+   },
+   {
+    "synonym": "1",
+    "n_codes": 96,
+    "example_codes": [
+     "C105723",
+     "C120073",
+     "C136548"
+    ]
+   },
+   {
+    "synonym": "3",
+    "n_codes": 87,
+    "example_codes": [
+     "C105726",
+     "C120075",
+     "C136550"
+    ]
+   },
+   {
+    "synonym": "Omicron",
+    "n_codes": 85,
+    "example_codes": [
+     "C184327",
+     "C185726",
+     "C185727"
+    ]
+   },
+   {
+    "synonym": "0",
+    "n_codes": 80,
+    "example_codes": [
+     "C105720",
+     "C105722",
+     "C120072"
+    ]
+   },
+   {
+    "synonym": "4",
+    "n_codes": 75,
+    "example_codes": [
+     "C105727",
+     "C120076",
+     "C137995"
+    ]
+   },
+   {
+    "synonym": "EC 2.3.2.27",
+    "n_codes": 67,
+    "example_codes": [
+     "C102819",
+     "C102917",
+     "C104653"
+    ]
+   },
+   {
+    "synonym": "Negative",
+    "n_codes": 54,
+    "example_codes": [
+     "C122809",
+     "C132226",
+     "C132892"
+    ]
+   }
+  ]
+ }
+}

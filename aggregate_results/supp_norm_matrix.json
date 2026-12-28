@@ -1,0 +1,194 @@
+[
+  {
+    "pair": "25.1->26.0",
+    "queries": 76364,
+    "norm_0 精确": {
+      "unique_pct": 74.72,
+      "ambiguous_pct": 24.82,
+      "lost_pct": 0.45
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 74.72,
+      "ambiguous_pct": 24.82,
+      "lost_pct": 0.45
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 74.65,
+      "ambiguous_pct": 24.9,
+      "lost_pct": 0.45
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 74.65,
+      "ambiguous_pct": 24.9,
+      "lost_pct": 0.45
+    }
+  },
+  {
+    "pair": "26.0->26.1",
+    "queries": 77408,
+    "norm_0 精确": {
+      "unique_pct": 75.07,
+      "ambiguous_pct": 24.71,
+      "lost_pct": 0.22
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 75.07,
+      "ambiguous_pct": 24.71,
+      "lost_pct": 0.22
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 74.99,
+      "ambiguous_pct": 24.79,
+      "lost_pct": 0.22
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 74.99,
+      "ambiguous_pct": 24.79,
+      "lost_pct": 0.22
+    }
+  },
+  {
+    "pair": "26.1->27.0",
+    "queries": 78283,
+    "norm_0 精确": {
+      "unique_pct": 75.09,
+      "ambiguous_pct": 24.55,
+      "lost_pct": 0.36
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 75.09,
+      "ambiguous_pct": 24.55,
+      "lost_pct": 0.36
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 75.02,
+      "ambiguous_pct": 24.63,
+      "lost_pct": 0.36
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 75.02,
+      "ambiguous_pct": 24.63,
+      "lost_pct": 0.36
+    }
+  },
+  {
+    "pair": "27.0->27.1",
+    "queries": 79026,
+    "norm_0 精确": {
+      "unique_pct": 75.11,
+      "ambiguous_pct": 24.49,
+      "lost_pct": 0.4
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 75.11,
+      "ambiguous_pct": 24.49,
+      "lost_pct": 0.4
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 75.04,
+      "ambiguous_pct": 24.56,
+      "lost_pct": 0.4
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 75.04,
+      "ambiguous_pct": 24.56,
+      "lost_pct": 0.4
+    }
+  },
+  {
+    "pair": "27.1->28.0",
+    "queries": 79661,
+    "norm_0 精确": {
+      "unique_pct": 65.82,
+      "ambiguous_pct": 22.53,
+      "lost_pct": 11.65
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 65.82,
+      "ambiguous_pct": 22.53,
+      "lost_pct": 11.65
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 74.02,
+      "ambiguous_pct": 24.17,
+      "lost_pct": 1.81
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 74.02,
+      "ambiguous_pct": 24.17,
+      "lost_pct": 1.81
+    }
+  },
+  {
+    "pair": "28.0->28.1",
+    "queries": 80448,
+    "norm_0 精确": {
+      "unique_pct": 74.87,
+      "ambiguous_pct": 24.59,
+      "lost_pct": 0.54
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 74.87,
+      "ambiguous_pct": 24.59,
+      "lost_pct": 0.54
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 74.87,
+      "ambiguous_pct": 24.6,
+      "lost_pct": 0.53
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 74.87,
+      "ambiguous_pct": 24.6,
+      "lost_pct": 0.53
+    }
+  },
+  {
+    "pair": "28.1->29.0",
+    "queries": 81143,
+    "norm_0 精确": {
+      "unique_pct": 75.09,
+      "ambiguous_pct": 24.58,
+      "lost_pct": 0.33
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 75.09,
+      "ambiguous_pct": 24.58,
+      "lost_pct": 0.33
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 75.08,
+      "ambiguous_pct": 24.59,
+      "lost_pct": 0.33
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 75.08,
+      "ambiguous_pct": 24.59,
+      "lost_pct": 0.33
+    }
+  },
+  {
+    "pair": "29.0->29.1",
+    "queries": 81719,
+    "norm_0 精确": {
+      "unique_pct": 75.27,
+      "ambiguous_pct": 24.63,
+      "lost_pct": 0.11
+    },
+    "norm_1 折叠空白": {
+      "unique_pct": 75.27,
+      "ambiguous_pct": 24.63,
+      "lost_pct": 0.11
+    },
+    "norm_2 删U+0020": {
+      "unique_pct": 75.26,
+      "ambiguous_pct": 24.64,
+      "lost_pct": 0.1
+    },
+    "norm_3 删全空白": {
+      "unique_pct": 75.26,
+      "ambiguous_pct": 24.64,
+      "lost_pct": 0.1
+    }
+  }
+]

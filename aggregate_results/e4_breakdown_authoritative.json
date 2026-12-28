@@ -1,0 +1,34 @@
+{
+  "caliber": "three_arm_comparison.py load()/norm(); 27.1 current primary-chain LLT vs 28.0 current names; 删空白档=删除名称中全部空白后重查",
+  "query_set": 79661,
+  "states_exact": {
+    "unique": 52434,
+    "ambiguous": 17948,
+    "lost": 9279
+  },
+  "states_after_space_deletion": {
+    "unique": 58966,
+    "ambiguous": 19255,
+    "lost": 1440
+  },
+  "unique_pct_after": 74.0212,
+  "lost_total": 9279,
+  "lost_no_space_name": 1155,
+  "lost_spaced_name": 8124,
+  "space_deletion_outcome_lost_rows": {
+    "recovered_unique": 6535,
+    "still_lost": 1440,
+    "recovered_ambiguous": 1304
+  },
+  "space_deletion_outcome_spaced_only": {
+    "recovered_unique": 6535,
+    "recovered_ambiguous": 1304,
+    "still_lost": 285
+  },
+  "after_space_deletion_lost": 1440,
+  "recovered_unique_row_level": 6535,
+  "recovered_ambiguous": 1304,
+  "still_lost_spaced": 285,
+  "net_unique_gain": 6532,
+  "unique_to_ambiguous_conversions": 3
+}

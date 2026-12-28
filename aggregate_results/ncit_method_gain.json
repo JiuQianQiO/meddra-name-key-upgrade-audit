@@ -1,0 +1,82 @@
+[
+ {
+  "pair": "25.09e->26.03e",
+  "n_common": 198010,
+  "baseline": {
+   "unique": 197418,
+   "multi": 261,
+   "lost": 331,
+   "hit_original": 197402,
+   "multi_has_original": 261,
+   "n": 198010
+  },
+  "method": {
+   "unique": 159903,
+   "multi": 38040,
+   "lost": 67,
+   "hit_original": 159899,
+   "multi_has_original": 38040,
+   "n": 198010
+  },
+  "auto": {
+   "multi_total": 38040,
+   "multi_auto": 32096,
+   "auto_pct": 84.37
+  },
+  "fail": {
+   "baseline_fail": 592,
+   "baseline_fail_pct": 0.3,
+   "residual_fail": 6011,
+   "residual_fail_pct": 3.04,
+   "gap_pp": -2.74
+  },
+  "rates": {
+   "A_unique": 99.7,
+   "A_hit": 99.69,
+   "B_unique": 80.76,
+   "B_hit": 80.75,
+   "B_multi": 19.21,
+   "B_lost": 0.03
+  }
+ },
+ {
+  "pair": "26.03e->26.09d",
+  "n_common": 202072,
+  "baseline": {
+   "unique": 201513,
+   "multi": 261,
+   "lost": 298,
+   "hit_original": 201505,
+   "multi_has_original": 261,
+   "n": 202072
+  },
+  "method": {
+   "unique": 163183,
+   "multi": 38843,
+   "lost": 46,
+   "hit_original": 163182,
+   "multi_has_original": 38843,
+   "n": 202072
+  },
+  "auto": {
+   "multi_total": 38843,
+   "multi_auto": 32839,
+   "auto_pct": 84.54
+  },
+  "fail": {
+   "baseline_fail": 559,
+   "baseline_fail_pct": 0.28,
+   "residual_fail": 6050,
+   "residual_fail_pct": 2.99,
+   "gap_pp": -2.72
+  },
+  "rates": {
+   "A_unique": 99.72,
+   "A_hit": 99.72,
+   "B_unique": 80.75,
+   "B_hit": 80.75,
+   "B_multi": 19.22,
+   "B_lost": 0.02
+  }
+ }
+]

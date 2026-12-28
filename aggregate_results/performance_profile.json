@@ -1,0 +1,46 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "python": "3.13.9",
+    "logical_cpus": 8,
+    "physical_cpus": 4,
+    "total_ram_gb": 15.73
+  },
+  "full_runs": [
+    {
+      "load_s": 1.3864,
+      "index_s": 0.2265,
+      "query_s": 0.2032,
+      "total_s": 1.8161,
+      "query_count": 79661,
+      "unique": 52434,
+      "ambiguous": 17948,
+      "lost": 9279
+    },
+    {
+      "load_s": 1.4638,
+      "index_s": 0.1859,
+      "query_s": 0.1731,
+      "total_s": 1.8228,
+      "query_count": 79661,
+      "unique": 52434,
+      "ambiguous": 17948,
+      "lost": 9279
+    },
+    {
+      "load_s": 1.2351,
+      "index_s": 0.1887,
+      "query_s": 0.1583,
+      "total_s": 1.5821,
+      "query_count": 79661,
+      "unique": 52434,
+      "ambiguous": 17948,
+      "lost": 9279
+    }
+  ],
+  "median_total_s": 1.8161,
+  "min_total_s": 1.5821,
+  "max_total_s": 1.8228,
+  "peak_process_rss_mb": 81.66
+}

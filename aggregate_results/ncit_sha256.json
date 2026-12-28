@@ -1,0 +1,41 @@
+{
+  "source": "NCI EVS Thesaurus FLAT distribution packages",
+  "artifacts": [
+    {
+      "file": "Thesaurus_22.09d.FLAT.zip",
+      "sha256": "1536b5d1637c608e540c394071b6695a94106065fb753d5a2e552abe4a5198bf"
+    },
+    {
+      "file": "Thesaurus_23.03d.FLAT.zip",
+      "sha256": "d666cf582e62f0287f548ea3a8befcd268b8209c5268ba3e861c373142ce6cff"
+    },
+    {
+      "file": "Thesaurus_23.09d.FLAT.zip",
+      "sha256": "1c874b2049956739ef232b77b1b7b4ac4b79fbf97227f3093ca59cecbdf0134b"
+    },
+    {
+      "file": "Thesaurus_24.03d.FLAT.zip",
+      "sha256": "120d7c117cf2671c3d638fcb8ea9db444b7fbd6127d58303d06f07ed7cb5ce39"
+    },
+    {
+      "file": "Thesaurus_24.09e.FLAT.zip",
+      "sha256": "6cb683af0c0be210afb47945a10f75371529ffd6289a521fa6c534a27a6132c2"
+    },
+    {
+      "file": "Thesaurus_25.03e.FLAT.zip",
+      "sha256": "2b976af6b2ca6499637bd429da31873644a40afe3027261faf4e47aacd6e1945"
+    },
+    {
+      "file": "Thesaurus_25.09e.FLAT.zip",
+      "sha256": "920744b5559b1f30dd1a726e3c6a837b26b51588ab786210e5ab98c86ad566b7"
+    },
+    {
+      "file": "Thesaurus_26.03e.FLAT.zip",
+      "sha256": "6e33f6915de72126c5aa5a59c8be1b06aaaae4efcc51211bff325050358a3b17"
+    },
+    {
+      "file": "Thesaurus_26.09d.FLAT.zip",
+      "sha256": "3c2743ffb33302226f6f4df3ee683d2812d2c8726f4094237b80a496cf48411b"
+    }
+  ]
+}

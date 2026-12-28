@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+outputs/
+logs/
+MEDDRA_DATA_*.csv
+MEDDRA_HISTORY_*.csv
+version_report_*.xlsx
+MedDRA_*_Detail_Report*.xlsx

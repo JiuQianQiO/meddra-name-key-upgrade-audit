@@ -1,0 +1,278 @@
+{
+  "pairs": [
+    {
+      "pair": "25.1->26.0",
+      "differ": 365,
+      "direct": 210,
+      "covered_after": 365,
+      "uncovered": 0,
+      "coverage_direct_pct": 57.5,
+      "coverage_after_pct": 100.0,
+      "by_category": {
+        "whitespace": {
+          "direct": 1,
+          "pt_follow": 0,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 75,
+          "pt_follow": 18,
+          "uncovered": 0
+        },
+        "other": {
+          "direct": 134,
+          "pt_follow": 137,
+          "uncovered": 0
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": 100.0,
+        "single_char": 100.0,
+        "other": 100.0
+      }
+    },
+    {
+      "pair": "26.0->26.1",
+      "differ": 192,
+      "direct": 126,
+      "covered_after": 191,
+      "uncovered": 1,
+      "coverage_direct_pct": 65.6,
+      "coverage_after_pct": 99.5,
+      "by_category": {
+        "whitespace": {
+          "direct": 0,
+          "pt_follow": 0,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 12,
+          "pt_follow": 21,
+          "uncovered": 1
+        },
+        "other": {
+          "direct": 114,
+          "pt_follow": 44,
+          "uncovered": 0
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": null,
+        "single_char": 97.1,
+        "other": 100.0
+      }
+    },
+    {
+      "pair": "26.1->27.0",
+      "differ": 301,
+      "direct": 235,
+      "covered_after": 300,
+      "uncovered": 1,
+      "coverage_direct_pct": 78.1,
+      "coverage_after_pct": 99.7,
+      "by_category": {
+        "whitespace": {
+          "direct": 0,
+          "pt_follow": 0,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 122,
+          "pt_follow": 16,
+          "uncovered": 1
+        },
+        "other": {
+          "direct": 113,
+          "pt_follow": 49,
+          "uncovered": 0
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": null,
+        "single_char": 99.3,
+        "other": 100.0
+      }
+    },
+    {
+      "pair": "27.0->27.1",
+      "differ": 338,
+      "direct": 216,
+      "covered_after": 338,
+      "uncovered": 0,
+      "coverage_direct_pct": 63.9,
+      "coverage_after_pct": 100.0,
+      "by_category": {
+        "whitespace": {
+          "direct": 0,
+          "pt_follow": 0,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 88,
+          "pt_follow": 58,
+          "uncovered": 0
+        },
+        "other": {
+          "direct": 128,
+          "pt_follow": 64,
+          "uncovered": 0
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": null,
+        "single_char": 100.0,
+        "other": 100.0
+      }
+    },
+    {
+      "pair": "27.1->28.0",
+      "differ": 9351,
+      "direct": 6744,
+      "covered_after": 9249,
+      "uncovered": 102,
+      "coverage_direct_pct": 72.1,
+      "coverage_after_pct": 98.9,
+      "by_category": {
+        "whitespace": {
+          "direct": 5707,
+          "pt_follow": 2124,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 347,
+          "pt_follow": 138,
+          "uncovered": 69
+        },
+        "other": {
+          "direct": 690,
+          "pt_follow": 243,
+          "uncovered": 33
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": 100.0,
+        "single_char": 87.5,
+        "other": 96.6
+      }
+    },
+    {
+      "pair": "28.0->28.1",
+      "differ": 457,
+      "direct": 342,
+      "covered_after": 456,
+      "uncovered": 1,
+      "coverage_direct_pct": 74.8,
+      "coverage_after_pct": 99.8,
+      "by_category": {
+        "whitespace": {
+          "direct": 6,
+          "pt_follow": 2,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 146,
+          "pt_follow": 65,
+          "uncovered": 1
+        },
+        "other": {
+          "direct": 190,
+          "pt_follow": 47,
+          "uncovered": 0
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": 100.0,
+        "single_char": 99.5,
+        "other": 100.0
+      }
+    },
+    {
+      "pair": "28.1->29.0",
+      "differ": 266,
+      "direct": 160,
+      "covered_after": 265,
+      "uncovered": 1,
+      "coverage_direct_pct": 60.2,
+      "coverage_after_pct": 99.6,
+      "by_category": {
+        "whitespace": {
+          "direct": 0,
+          "pt_follow": 0,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 73,
+          "pt_follow": 11,
+          "uncovered": 1
+        },
+        "other": {
+          "direct": 87,
+          "pt_follow": 94,
+          "uncovered": 0
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": null,
+        "single_char": 98.8,
+        "other": 100.0
+      }
+    },
+    {
+      "pair": "29.0->29.1",
+      "differ": 86,
+      "direct": 65,
+      "covered_after": 84,
+      "uncovered": 2,
+      "coverage_direct_pct": 75.6,
+      "coverage_after_pct": 97.7,
+      "by_category": {
+        "whitespace": {
+          "direct": 8,
+          "pt_follow": 2,
+          "uncovered": 0
+        },
+        "single_char": {
+          "direct": 15,
+          "pt_follow": 1,
+          "uncovered": 1
+        },
+        "other": {
+          "direct": 42,
+          "pt_follow": 16,
+          "uncovered": 1
+        }
+      },
+      "strata_after_pct": {
+        "whitespace": 100.0,
+        "single_char": 94.1,
+        "other": 98.3
+      }
+    }
+  ],
+  "total_by_category": {
+    "whitespace": {
+      "n": 7850,
+      "direct": 5722,
+      "pt_follow": 2128,
+      "uncovered": 0,
+      "coverage_direct_pct": 72.9,
+      "coverage_after_pct": 100.0
+    },
+    "single_char": {
+      "n": 1280,
+      "direct": 878,
+      "pt_follow": 328,
+      "uncovered": 74,
+      "coverage_direct_pct": 68.6,
+      "coverage_after_pct": 94.2
+    },
+    "other": {
+      "n": 2226,
+      "direct": 1498,
+      "pt_follow": 694,
+      "uncovered": 34,
+      "coverage_direct_pct": 67.3,
+      "coverage_after_pct": 98.5
+    }
+  }
+}

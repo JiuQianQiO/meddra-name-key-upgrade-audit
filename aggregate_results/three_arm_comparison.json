@@ -1,0 +1,60 @@
+{
+  "pair": "27.1->28.0",
+  "total_active": 79661,
+  "states": {
+    "unique": 52434,
+    "ambiguous": 17948,
+    "lost": 9279
+  },
+  "ambiguous_groups": 7854,
+  "arms": [
+    {
+      "arm": "A 官方 VR（不展开）",
+      "flagged": 6743,
+      "alert_records": 6743,
+      "potential_review_units": 6743,
+      "review_unit_type": "record",
+      "hit_lost": 6681,
+      "lost_recall_pct": 72.0,
+      "hit_ambiguous": 31,
+      "amb_recall_pct": 0.2,
+      "false_alarm": 31,
+      "flag_precision_pct": 99.5
+    },
+    {
+      "arm": "B 官方 VR + PT 展开",
+      "flagged": 9253,
+      "alert_records": 9253,
+      "potential_review_units": 9253,
+      "review_unit_type": "record",
+      "hit_lost": 9175,
+      "lost_recall_pct": 98.9,
+      "hit_ambiguous": 32,
+      "amb_recall_pct": 0.2,
+      "false_alarm": 46,
+      "flag_precision_pct": 99.5
+    },
+    {
+      "arm": "C B + 撞名检测",
+      "flagged": 27169,
+      "alert_records": 27169,
+      "potential_review_units": 17075,
+      "review_unit_type": "mixed_record_and_name_group",
+      "record_level_units": 9221,
+      "multiple_candidate_name_groups": 7854,
+      "hit_lost": 9175,
+      "lost_recall_pct": 98.9,
+      "hit_ambiguous": 17948,
+      "amb_recall_pct": 100.0,
+      "false_alarm": 46,
+      "flag_precision_pct": 99.8
+    }
+  ],
+  "gain_B_over_A": 2494,
+  "gain_C_over_B": 17916,
+  "manual_units_C": {
+    "record_level_units": 9221,
+    "multiple_candidate_name_groups": 7854,
+    "potential_review_units": 17075
+  }
+}

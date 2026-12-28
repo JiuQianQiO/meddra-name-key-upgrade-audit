@@ -1,0 +1,46 @@
+{
+  "dataset": "SIMULATED",
+  "disclaimer": "Synthetic demonstration data. No real MedDRA content. All numbers are small constructed values that illustrate the protocol flow only and must not be quoted as real MedDRA statistics. See README.md in this folder.",
+  "v1_terms": 150,
+  "v2_terms": 150,
+  "differ": {
+    "changed": 33,
+    "space_only": 5,
+    "one_char": 6,
+    "other": 22
+  },
+  "collision_groups_v2": [
+    {
+      "name": "illustrative class 06",
+      "codes": [
+        "SIM10018",
+        "SIM10019",
+        "SIM10020"
+      ],
+      "n": 3
+    },
+    {
+      "name": "merged label syndrome",
+      "codes": [
+        "SIM10040",
+        "SIM10041"
+      ],
+      "n": 2
+    }
+  ],
+  "official_accounting": {
+    "official_llt_rows": 22,
+    "direct_coverage_pct": 66.7,
+    "coverage_after_pt_follow_expansion_pct": 75.8,
+    "expansion_adds_llt_rows": 3,
+    "note": "官方不记空白规范化与 PT 同名跟随（演示记账粒度差异）"
+  },
+  "inventory_resolution": {
+    "records": 71,
+    "unique": 37,
+    "ambiguous": 1,
+    "recovered_by_norm_ladder": 5,
+    "recovered_by_pt_follow": 3,
+    "flagged_for_manual_review": 25
+  }
+}

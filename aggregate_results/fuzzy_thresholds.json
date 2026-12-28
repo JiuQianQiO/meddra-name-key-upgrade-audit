@@ -1,0 +1,15 @@
+{
+  "dataset": "27.1->28.0 exact unmatched queries",
+  "lost_queries": 9279,
+  "candidate_domain": "28.0 current primary-path LLTs",
+  "thresholds": {
+    "60": {"resolved": 9252, "resolved_pct_of_lost": 99.71, "resolved_pct_of_query": 11.61, "correct": 8880, "precision": 95.98, "falsely_resolved": 372},
+    "70": {"resolved": 9161, "resolved_pct_of_lost": 98.73, "resolved_pct_of_query": 11.5, "correct": 8847, "precision": 96.57, "falsely_resolved": 314},
+    "75": {"resolved": 9093, "resolved_pct_of_lost": 98.0, "resolved_pct_of_query": 11.41, "correct": 8834, "precision": 97.15, "falsely_resolved": 259},
+    "80": {"resolved": 8940, "resolved_pct_of_lost": 96.35, "resolved_pct_of_query": 11.22, "correct": 8749, "precision": 97.86, "falsely_resolved": 191},
+    "85": {"resolved": 8305, "resolved_pct_of_lost": 89.5, "resolved_pct_of_query": 10.43, "correct": 8186, "precision": 98.57, "falsely_resolved": 119},
+    "90": {"resolved": 6367, "resolved_pct_of_lost": 68.62, "resolved_pct_of_query": 7.99, "correct": 6313, "precision": 99.15, "falsely_resolved": 54},
+    "95": {"resolved": 1792, "resolved_pct_of_lost": 19.31, "resolved_pct_of_query": 2.25, "correct": 1780, "precision": 99.33, "falsely_resolved": 12},
+    "99": {"resolved": 0, "resolved_pct_of_lost": 0.0, "resolved_pct_of_query": 0.0, "correct": 0, "precision": null, "falsely_resolved": 0}
+  }
+}

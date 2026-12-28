@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or aggregate results, please cite the repository and the accompanying manuscript."
+type: software
+title: "MedDRA Name-Key Upgrade Continuity Audit: Public Code and Aggregate Results"
+authors:
+  - family-names: Wang
+    given-names: Zhi
+    orcid: "https://orcid.org/0009-0002-5652-2652"
+    affiliation: "School of Electronics and Information Engineering, Tiangong University, Tianjin, China"
+  - family-names: Xiao
+    given-names: Zhitao
+    orcid: "https://orcid.org/0000-0003-2444-9198"
+    affiliation: "School of Life Sciences, Tiangong University, Tianjin, China"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/JiuQianQiO/meddra-name-key-upgrade-audit"
+keywords:
+  - MedDRA
+  - NCIt
+  - biomedical terminology
+  - terminology versioning
+  - pharmacovigilance
+  - reproducibility
