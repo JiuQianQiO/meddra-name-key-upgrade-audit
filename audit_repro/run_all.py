@@ -17,6 +17,7 @@ ORDER = [
     "_primary_key_check.py",
     "_audit_resolve_meddra_all.py",
     "_audit_resolve2.py",
+    "_audit_resolve_en.py",
     "_audit_table2_expand.py",
     "_audit_expand.py",
     "_audit_expand_unfollowed.py",

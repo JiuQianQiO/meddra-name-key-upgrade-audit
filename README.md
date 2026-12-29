@@ -9,7 +9,7 @@ It contains analysis code, an independent verification suite, synthetic demonstr
 - `code/` — analysis scripts for MedDRA version-report processing, Differ/Collide/Resolve/Expand audits, NCIt validation, expert-review aggregation, and synthetic-data generation.
 - `audit_repro/` — a standalone verification suite that independently recomputes key counts and primary-key consistency from local MedDRA wide-table snapshots.
 - `data_simulated/` — deterministic synthetic demonstration files marked `synthetic=TRUE`; they are not real MedDRA data and must not be cited as study results.
-- `aggregate_results/` — count-level JSON outputs supporting manuscript results, including NCIt release checksums. No record-level MedDRA names or codes are included.
+- `aggregate_results/` — count-level JSON outputs supporting manuscript results, including NCIt release checksums and the English-name-layer Resolve sensitivity table (`resolve_en_sensitivity.json`, Supplementary Material S7). No record-level MedDRA names or codes are included.
 - `ADJUDICATION_MANUAL.md` — general expert-review and adjudication rules, without record-level terminology items or expert identities.
 - `NCIT_DATA_DICTIONARY.md` — field layout and analysis conventions for the NCIt `Thesaurus.txt` releases.
 - `DATA_AND_SCOPE.md` — data-access, licensing, and redistribution boundaries.
