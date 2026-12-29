@@ -1,6 +1,6 @@
 # MedDRA Name-Key Upgrade Continuity Audit: Public Code and Aggregate Results
 
-This package accompanies the manuscript *Auditing Name-Key Upgrade Continuity in Versioned Biomedical Terminologies: A Hierarchy-Aware Pre-Upgrade Method Evaluated in MedDRA with Partial Cross-Resource Validation in NCIt*.
+This package accompanies the manuscript *Name-key upgrade continuity: a hierarchy-aware pre-upgrade audit evaluated in MedDRA and partially validated in NCIt*.
 
 It contains analysis code, an independent verification suite, synthetic demonstration data, and aggregate count-level results. It contains **no raw MedDRA release snapshots, no restricted term-level tables, and no expert adjudication records**.
 
