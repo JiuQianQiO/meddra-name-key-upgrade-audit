@@ -21,8 +21,10 @@ ORDER = [
     "_audit_table2_expand.py",
     "_audit_expand.py",
     "_audit_expand_unfollowed.py",
+    "_audit_coverage_by_category.py",
     "_audit_table3_typology.py",
     "_audit_collision_similarity.py",
+    "_audit_collision_9versions.py",
     "_audit_alert_strategies.py",
     "_audit_alert_reconciliation.py",
     "_audit_pt.py",
@@ -73,6 +75,19 @@ def parse_args() -> argparse.Namespace:
         help="Directory for verification JSON/Markdown outputs and logs.",
     )
     return parser.parse_args()
+
+
+def compare_with_aggregate(name: str, computed: object, key: str | None = None) -> list[str]:
+    """Compare a recomputed payload with the archived aggregate result when it is present."""
+    archived_path = HERE.parent / "aggregate_results" / name
+    if not archived_path.exists():
+        return []
+    archived = json.loads(archived_path.read_text(encoding="utf-8"))
+    if key is not None:
+        archived = archived.get(key)
+    if archived != computed:
+        return [f"recomputed output differs from aggregate_results/{name}"]
+    return []
 
 
 def verify_outputs(output_dir: Path) -> list[str]:
@@ -142,6 +157,37 @@ def verify_outputs(output_dir: Path) -> list[str]:
     )
     if (alerts["C_warn"], alerts["C_unit_item"], alerts["C_unit_group"]) != (27169, 9221, 7854):
         issues.append(f"unexpected alert-strategy counts: {alerts}")
+
+    similarity = json.loads(
+        (output_dir / "_audit_collision_similarity.json").read_text(encoding="utf-8")
+    )
+    if (similarity["groups"], similarity["terms"]) != (8837, 20190):
+        issues.append(f"unexpected 29.1 collision-similarity counts: {similarity}")
+
+    collision = json.loads(
+        (output_dir / "_audit_collision_9versions.json").read_text(encoding="utf-8")
+    )
+    expected_29_1 = {"n": 82124, "groups": 8837, "coll": 20190, "pct": 24.58}
+    if len(collision) != 9 or collision.get("29.1") != expected_29_1:
+        issues.append(f"unexpected nine-release collision counts: {collision.get('29.1')}")
+    issues.extend(compare_with_aggregate("collision_9versions.json", collision))
+
+    coverage = json.loads(
+        (output_dir / "_audit_coverage_by_category.json").read_text(encoding="utf-8")
+    )["total_by_category"]
+    expected_coverage = {
+        "whitespace": (7850, 5722, 2128, 0),
+        "single_char": (1280, 878, 328, 74),
+        "other": (2226, 1498, 694, 34),
+    }
+    for category, (n, direct, pt_follow, uncovered) in expected_coverage.items():
+        row = coverage.get(category, {})
+        observed = (row.get("n"), row.get("direct"), row.get("pt_follow"), row.get("uncovered"))
+        if observed != (n, direct, pt_follow, uncovered):
+            issues.append(f"unexpected coverage by category for {category}: {row}")
+    issues.extend(
+        compare_with_aggregate("coverage_by_category.json", coverage, key="total_by_category")
+    )
 
     return issues
 

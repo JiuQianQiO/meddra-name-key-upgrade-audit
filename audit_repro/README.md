@@ -17,15 +17,15 @@ Set `MEDDRA_DATA_DIR` to that directory, or pass `--data-dir`. Outputs default t
 python audit_repro/run_all.py --data-dir /path/to/meddra_files
 ```
 
-`run_all.py` runs the 17 scripts in dependency order, stores per-script logs under `logs/`, writes count-level JSON/Markdown outputs to the selected output directory, and verifies key manuscript totals and primary-key checks.
+`run_all.py` runs the 20 scripts in dependency order, stores per-script logs under `logs/`, writes count-level JSON/Markdown outputs to the selected output directory, and verifies key manuscript totals and primary-key checks. Where an archived aggregate exists under `../aggregate_results/`, the recomputed output is also compared with it.
 
 ## Manuscript mapping
 
 - **Table 1 (Resolve and identity recovery):** `_audit_resolve2.py`, `_audit_resolve_meddra_all.py`, `_audit_missing.py`, `_audit_trans.py`, `_audit_47a.py`, `_audit_47b.py`, `_audit_47c.py`.
-- **Table 2 (official coverage and Expand):** `_audit_table2_expand.py`, `_audit_expand.py`, `_audit_expand_unfollowed.py`.
+- **Table 2 (official coverage and Expand):** `_audit_table2_expand.py`, `_audit_expand.py`, `_audit_expand_unfollowed.py`, and `_audit_coverage_by_category.py` (coverage by difference category, Table 2 × Table 3; compared with `../aggregate_results/coverage_by_category.json`).
 - **Table 3 (Differ composition):** `_audit_table3_typology.py`; aggregate counts are also in `../aggregate_results/differ_8pairs_recomputed.json`.
 - **Section 4.5 alert strategies:** `_audit_alert_strategies.py`, `_audit_alert_reconciliation.py`.
-- **Collision similarity strata (S4.1):** `_audit_collision_similarity.py`.
+- **Collision groups and similarity strata (S4.0–S4.1):** `_audit_collision_9versions.py` (nine-release group counts; compared with `../aggregate_results/collision_9versions.json`) and `_audit_collision_similarity.py` (29.1 similarity strata).
 - **PT migration breakdown:** `_audit_pt.py`, `_audit_pt_breakdown.py`.
 - **Primary-key consistency (all nine snapshots):** `_primary_key_check.py`; the generated `_primary_key_check.json` is also stored as `../aggregate_results/primary_key_check.json`.
 
